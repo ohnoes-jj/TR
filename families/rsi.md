@@ -27,11 +27,17 @@
 - 판단: 80% 미달 [2-3-01]
 
 ## 버린 것 / 코어 제외 (이유)
-- je-suis-tm quant-trading의 RSI 패턴(2-1-03): README에 성과 숫자 없음 + '수수료·슬리피지 0' 가정.
+- je-suis-tm quant-trading의 RSI 패턴(2-1-03): README에 성과 숫자 없음 + '수수료·슬리피지 0' 가정. 다만 RSI 전략(과매수/과매도·RSI 머리어깨)을 포함하므로 이 가족 대표 항목으로 유지.
+- freqtrade-strategies의 RSI 진입(2-1-07, 예: Strategy003 RSI<28, hlhb RSI 50 돌파): README에 성과 숫자 없음. 단독 진입 신호는 우리 규칙과 충돌 → 참고만.
 - sunilp303 RSI Divergence(TV), blitz_algo RSI 반전: 통계 없음(미검증).
 
 ## 이 가족의 아이디어 파일
-- [2-1-03 quant-trading(je-suis-tm): RSI 패턴·볼린저 W·파라볼릭SAR·MACD 백테스트 모음](../2-1-github/2-1-03-quant-trading-indicator-suite.md) — 우선순위 2
+- [2-1-03 quant-trading(je-suis-tm): RSI 패턴·볼린저 W·파라볼릭SAR·MACD 백테스트 모음](../2-1-github/2-1-03-quant-trading-indicator-suite.md) — 우선순위 2 · RSI 전략 포함
+- [2-1-06 ta-lib-python: TA-Lib 파이썬 래퍼(RSI·SMA·EMA 등 200+ 지표)](../2-1-github/2-1-06-talib-python-indicators.md) — 우선순위 3 · 계산 도구
+- [2-1-07 freqtrade-strategies: Freqtrade 공식 전략 모음(RSI·이평 진입/청산·하이퍼옵트 템플릿)](../2-1-github/2-1-07-freqtrade-strategies-rsi.md) — 우선순위 2 · 진입 신호 참고만
+- [2-1-10 ta(bukosabino): Pandas·NumPy 기술지표 라이브러리(EMA·SMA·RSI)](../2-1-github/2-1-10-bukosabino-ta-indicators.md) — 우선순위 3 · 계산 도구
+- [2-1-11 ta4j: 자바 기술분석·백테스트 라이브러리(EMA·SMA·RSI)](../2-1-github/2-1-11-ta4j-java-indicators.md) — 우선순위 3 · 계산 도구
+- [2-1-12 technicalindicators: TypeScript/JavaScript 실시간 지표(EMA·SMA·RSI)](../2-1-github/2-1-12-technicalindicators-js.md) — 우선순위 2 · 계산 도구
 - [2-3-01 Hedonist Reality Check: 인기 전략 30개를 Binance 퍼프 100종에서 정직하게 시험](../2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md) — 우선순위 5
 - [2-3-04 X @s1rozha_: BTC 일봉 RSI 전략 정직한 백테스트 시리즈](../2-3-community/2-3-04-s1rozha-rsi-btc-daily.md) — 우선순위 2
 

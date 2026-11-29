@@ -2,12 +2,12 @@
 
 - **출처 URL**: https://github.com/polakowo/vectorbt
 - **인기 지표(읽은 날짜 포함)**: vectorbt ★9,971(push 2026-11-11, NOASSERTION) · backtesting.py ★9,307(push 2026-08-05, AGPL-3.0) · jesse ★8,842(push 2026-11-23, MIT) · backtrader ★23,829(push 2024-08-19, GPL-3.0, 2년 넘게 업데이트 없음) (읽은 날짜 2026-11-28)
-- **방법 가족**: 기타(ML·마켓메이킹·도구·검증 방법론 등)
+- **방법 가족**: 이동평균, 기타(ML·마켓메이킹·도구·검증 방법론 등)
 - **검증 등급**: 도구(성과 주장 없음)
 - **백테스트 우선순위**: **3 / 5**
 
 ## 핵심 로직 (쉬운 말)
-전략 아이디어가 아니라 '시험 도구'. vectorbt는 파라미터를 수천 개 한꺼번에 바꿔 보는 스윕에 강하고, backtesting.py는 가볍고 읽기 쉬움, Jesse는 암호화폐 전용 + 라이브 연결.
+전략 아이디어가 아니라 '시험 도구'. vectorbt는 파라미터를 수천 개 한꺼번에 바꿔 보는 스윕에 강하고, backtesting.py는 가볍고 읽기 쉬움, Jesse는 암호화폐 전용 + 라이브 연결. **vectorbt 예제에는 이중 SMA 크로스오버와 대규모 파라미터 스윕이 있어 이동평균 가족에도 해당한다.** SMA 교차 예제 자체는 [2-1-08 backtrader](2-1-08-backtrader-sma-crossover.md), [2-1-09 backtesting.py SmaCross](2-1-09-backtesting-py-smacross.md)를 본다. 우리 규칙에서 이평 교차는 추세 필터·타이브레이커로만 쓰고 단독 진입 신호로 쓰지 않는다.
 
 ## 정확한 규칙 / 수식
 해당 없음(도구). 선택 기준: 파라미터 스윕 → vectorbt, 단일 전략 확인 → backtesting.py.

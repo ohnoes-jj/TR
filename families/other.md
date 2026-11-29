@@ -31,7 +31,14 @@
 - [2-1-02 NostalgiaForInfinity: 5분봉 다조건 눌림 매수(Freqtrade)](../2-1-github/2-1-02-nfi-multi-condition-dip-buy.md) — 우선순위 2
 - [2-1-03 quant-trading(je-suis-tm): RSI 패턴·볼린저 W·파라볼릭SAR·MACD 백테스트 모음](../2-1-github/2-1-03-quant-trading-indicator-suite.md) — 우선순위 2
 - [2-1-04 intelligent-trading-bot: 머신러닝 신호 생성 파이프라인](../2-1-github/2-1-04-intelligent-trading-bot-ml.md) — 우선순위 1
-- [2-1-05 백테스트 엔진(vectorbt · backtesting.py · Jesse): 3-x 실험실용 도구](../2-1-github/2-1-05-vectorbt-sweep-engines.md) — 우선순위 3
+- [2-1-05 백테스트 엔진(vectorbt · backtesting.py · Jesse): 3-x 실험실용 도구](../2-1-github/2-1-05-vectorbt-sweep-engines.md) — 우선순위 3 · vectorbt 예제에 이중 SMA 크로스오버
+- [2-1-06 ta-lib-python: TA-Lib 파이썬 래퍼(RSI·SMA·EMA 등 200+ 지표)](../2-1-github/2-1-06-talib-python-indicators.md) — 우선순위 3 · 계산 도구
+- [2-1-07 freqtrade-strategies: Freqtrade 공식 전략 모음(RSI·이평 진입/청산·하이퍼옵트 템플릿)](../2-1-github/2-1-07-freqtrade-strategies-rsi.md) — 우선순위 2
+- [2-1-08 backtrader: 이벤트 기반 백테스트와 SMA 크로스오버 예제](../2-1-github/2-1-08-backtrader-sma-crossover.md) — 우선순위 3 · 계산·시험 도구
+- [2-1-09 backtesting.py: 가벼운 백테스터와 대표 예제 SmaCross](../2-1-github/2-1-09-backtesting-py-smacross.md) — 우선순위 3 · 계산·시험 도구
+- [2-1-10 ta(bukosabino): Pandas·NumPy 기술지표 라이브러리(EMA·SMA·RSI)](../2-1-github/2-1-10-bukosabino-ta-indicators.md) — 우선순위 3 · 계산 도구
+- [2-1-11 ta4j: 자바 기술분석·백테스트 라이브러리(EMA·SMA·RSI)](../2-1-github/2-1-11-ta4j-java-indicators.md) — 우선순위 3 · 계산 도구
+- [2-1-12 technicalindicators: TypeScript/JavaScript 실시간 지표(EMA·SMA·RSI)](../2-1-github/2-1-12-technicalindicators-js.md) — 우선순위 2 · 계산 도구
 - [2-3-02 r/algotrading u/goshetovan: Binance 선물 추세추종 886거래 백테스트](../2-3-community/2-3-02-goshetovan-trend-following-886.md) — 우선순위 2
 - [2-3-03 r/algotradingcrypto u/CamundaJenkins: 4h/1d 멀티 플레이북(sweep-reclaim 등)](../2-3-community/2-3-03-camundajenkins-sweep-reclaim-playbooks.md) — 우선순위 4
 - [2-3-05 X @DaviddDotTech: 'Trendhoo v5' BTC 2시간봉 숏 전략 373거래](../2-3-community/2-3-05-daviddtech-trendhoo-2h-short.md) — 우선순위 2
