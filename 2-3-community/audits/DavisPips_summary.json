@@ -1,0 +1,26 @@
+{
+ "author": "DavisPips",
+ "posts_read": 71,
+ "counts": {
+  "loss": 20,
+  "ungradable": 14,
+  "cancelled": 18,
+  "win": 15,
+  "open": 4
+ },
+ "graded_n": 35,
+ "wins": 15,
+ "losses": 20,
+ "win_rate": 0.429,
+ "wilson95": [
+  0.28,
+  0.591
+ ],
+ "avg_R": -0.391,
+ "period": [
+  "2026-11-21T08:45:00.000Z",
+  "2026-11-27T20:55:31.000Z"
+ ],
+ "low_confidence": false,
+ "generated": "2026-11-28T17:40+00:00"
+}

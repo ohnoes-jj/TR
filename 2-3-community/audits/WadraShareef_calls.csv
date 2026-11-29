@@ -1,0 +1,11 @@
+author,post_id,url,ts_utc,symbol,side,entry_lo,entry_hi,sl,t1,status,reason,R
+WadraShareef,2099389939360190770,https://x.com/WadraShareef/status/2099389939360190770,2026-09-14T06:49:00.000Z,,long,,,,,ungradable,no_levels_or_symbol,
+WadraShareef,2102552347671154989,https://x.com/WadraShareef/status/2102552347671154989,2026-09-23T00:15:17.000Z,,long,,,,,ungradable,no_levels_or_symbol,
+WadraShareef,2103100664926568872,https://x.com/WadraShareef/status/2103100664926568872,2026-09-24T12:34:06.000Z,,long,,,,,ungradable,no_levels_or_symbol,
+WadraShareef,2103109994509897768,https://x.com/WadraShareef/status/2103109994509897768,2026-09-24T13:11:11.000Z,,long,,,,,ungradable,no_levels_or_symbol,
+WadraShareef,2103303262430781526,https://x.com/WadraShareef/status/2103303262430781526,2026-09-25T01:59:09.000Z,,long,,,,,ungradable,no_levels_or_symbol,
+WadraShareef,2103339325790281795,https://x.com/WadraShareef/status/2103339325790281795,2026-09-25T04:22:28.000Z,,short,,,,,ungradable,no_levels_or_symbol,
+WadraShareef,2103355622284521610,https://x.com/WadraShareef/status/2103355622284521610,2026-09-25T05:27:13.000Z,,short,,,,,ungradable,no_levels_or_symbol,
+WadraShareef,2109174517209681943,https://x.com/WadraShareef/status/2109174517209681943,2026-10-11T06:49:26.000Z,,long,,,,,ungradable,no_levels_or_symbol,
+WadraShareef,2111707619895230528,https://x.com/WadraShareef/status/2111707619895230528,2026-10-18T06:35:04.000Z,,long,,,,,ungradable,no_levels_or_symbol,
+WadraShareef,2124393624851161280,https://x.com/WadraShareef/status/2124393624851161280,2026-11-22T06:44:44.000Z,BTCUSDT,short,59040.0,59040.0,62115.0,48988.0,loss,stop_first,-1.0

@@ -1,0 +1,14 @@
+author,post_id,url,ts_utc,symbol,side,entry_lo,entry_hi,sl,t1,status,reason,R
+Customized_Fix,2124078133855080495,https://x.com/Customized_Fix/status/2124078133855080495,2026-11-21T09:51:05.000Z,VELVET,long,,,,,ungradable,no_levels_or_symbol,
+Customized_Fix,2124079306506698904,https://x.com/Customized_Fix/status/2124079306506698904,2026-11-21T09:55:44.000Z,BTCUSDT,long,58264.97,58264.97,57155.65,60049.47,win,t1_first,1.61
+Customized_Fix,2124079557909094634,https://x.com/Customized_Fix/status/2124079557909094634,2026-11-21T09:56:44.000Z,ETHUSDT,long,1598.0,1598.0,1564.0,1667.0,cancelled,target_or_stop_before_fill,
+Customized_Fix,2124080358425493573,https://x.com/Customized_Fix/status/2124080358425493573,2026-11-21T09:59:55.000Z,INJUSDT,long,6.135,6.135,5.964,6.44,loss,stop_first,-1.0
+Customized_Fix,2124080566643704124,https://x.com/Customized_Fix/status/2124080566643704124,2026-11-21T10:00:45.000Z,BLESS,long,,,,,ungradable,no_levels_or_symbol,
+Customized_Fix,2124510652085526601,https://x.com/Customized_Fix/status/2124510652085526601,2026-11-22T14:29:45.000Z,ETH,long,,,,,ungradable,no_levels_or_symbol,
+Customized_Fix,2124510815030333580,https://x.com/Customized_Fix/status/2124510815030333580,2026-11-22T14:30:24.000Z,BTC,long,,,,,ungradable,no_levels_or_symbol,
+Customized_Fix,2124512127574556714,https://x.com/Customized_Fix/status/2124512127574556714,2026-11-22T14:35:37.000Z,BTW,short,,,,,ungradable,no_levels_or_symbol,
+Customized_Fix,2124512332248408262,https://x.com/Customized_Fix/status/2124512332248408262,2026-11-22T14:36:26.000Z,EVAA,long,,,,,ungradable,no_levels_or_symbol,
+Customized_Fix,2124516630944170055,https://x.com/Customized_Fix/status/2124516630944170055,2026-11-22T14:53:31.000Z,ETH,long,,,,,ungradable,no_levels_or_symbol,
+Customized_Fix,2124872357257044067,https://x.com/Customized_Fix/status/2124872357257044067,2026-11-23T14:27:02.000Z,SOL,long,,,,,ungradable,no_levels_or_symbol,
+Customized_Fix,2124873275608314285,https://x.com/Customized_Fix/status/2124873275608314285,2026-11-23T14:30:41.000Z,MMT,short,,,,,ungradable,no_levels_or_symbol,
+Customized_Fix,2125451049251270989,https://x.com/Customized_Fix/status/2125451049251270989,2026-11-25T04:46:33.000Z,BTC,short,,,,,ungradable,no_levels_or_symbol,

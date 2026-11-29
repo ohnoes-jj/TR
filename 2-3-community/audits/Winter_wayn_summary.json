@@ -1,0 +1,27 @@
+{
+ "author": "Winter_wayn",
+ "posts_read": 81,
+ "counts": {
+  "ungradable": 29,
+  "win": 8,
+  "loss": 30,
+  "expired": 1,
+  "cancelled": 10,
+  "open": 3
+ },
+ "graded_n": 38,
+ "wins": 8,
+ "losses": 30,
+ "win_rate": 0.211,
+ "wilson95": [
+  0.111,
+  0.363
+ ],
+ "avg_R": -0.703,
+ "period": [
+  "2026-10-03T06:00:30.000Z",
+  "2026-11-27T19:25:23.000Z"
+ ],
+ "low_confidence": false,
+ "generated": "2026-11-28T09:58+00:00"
+}

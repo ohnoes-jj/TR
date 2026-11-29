@@ -1,0 +1,25 @@
+{
+ "author": "Customized_Fix",
+ "posts_read": 13,
+ "counts": {
+  "ungradable": 10,
+  "win": 1,
+  "cancelled": 1,
+  "loss": 1
+ },
+ "graded_n": 2,
+ "wins": 1,
+ "losses": 1,
+ "win_rate": 0.5,
+ "wilson95": [
+  0.095,
+  0.905
+ ],
+ "avg_R": 0.305,
+ "period": [
+  "2026-11-21T09:55:44.000Z",
+  "2026-11-21T09:59:55.000Z"
+ ],
+ "low_confidence": true,
+ "generated": "2026-11-28T09:59+00:00"
+}

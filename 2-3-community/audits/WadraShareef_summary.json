@@ -1,0 +1,23 @@
+{
+ "author": "WadraShareef",
+ "posts_read": 10,
+ "counts": {
+  "ungradable": 9,
+  "loss": 1
+ },
+ "graded_n": 1,
+ "wins": 0,
+ "losses": 1,
+ "win_rate": 0.0,
+ "wilson95": [
+  0.0,
+  0.793
+ ],
+ "avg_R": -1.0,
+ "period": [
+  "2026-11-22T06:44:44.000Z",
+  "2026-11-22T06:44:44.000Z"
+ ],
+ "low_confidence": true,
+ "generated": "2026-11-28T17:34+00:00"
+}

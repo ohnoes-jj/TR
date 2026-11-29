@@ -1,0 +1,44 @@
+# 선별: 기타(ML·마켓메이킹·도구·검증 방법론 등)
+
+> 선별 기준: **검증된 ~80% 적중** 저자·전략만 코어에 남김. 이번 조사(2026-11-28)에서 이 기준을 통과한 항목은 **0개**. 아래는 '기준 미달이지만 증거가 가장 좋은 것'을 각각 따로(섞지 않고) 남기고, 나머지는 버린 이유와 함께 기록했어요.
+
+## 코어(검증된 ~80%)
+**없음 (0개).**
+
+## 남겨 둔 증거 (80% 미달이지만 근거 있음 — 각각 따로)
+### DaviddDotTech 'Trendhoo v5' BTC 2h 숏
+- 증거: 373거래 · 승률 45.58% · PF 1.563 · +3,647%(2021-01~) · 규칙 비공개
+- 등급: B(자기보고)
+- 판단: 80% 미달·재현 불가 [2-3-05]
+
+### nullregistry 'BTC 80% 승률 봇 재구성'
+- 증거: 329거래 중 263 수익(79.9%) · +174% vs 단순 보유 +429% · 규칙·기간 미공개
+- 등급: B(자기보고, 증빙 없음)
+- 판단: **유일하게 80%에 닿은 공개 숫자지만 보유에 짐 + 규칙 없음** → 코어 아님 [2-3-07]
+
+### 우리 직접 채점: aamon1428 / Winter_wayn / DavisPips
+- 증거: aamon1428 n=51 승률 39.2% · Winter_wayn n=38 21.1% · DavisPips n=35 42.9%
+- 등급: A
+- 판단: 측정 완료, 80% 근처 0명 [2-3-08, audits/README.md]
+
+## 버린 것 / 코어 제외 (이유)
+- tarvis_trade 'Marlin 승률 95.4%·1,508거래': 가설적 워크포워드, 계정 팔로워 74, 증빙 없음.
+- 0xJamino 'my Grok Bot' 24시간 승률 72~83% 홍보 5건: 거래 내역·규칙 없음, 같은 틀 반복.
+- NostalgiaForInfinity(2-1-02), intelligent-trading-bot(2-1-04): README에 성과 숫자 없음.
+- CryptoCapo_·EmperorBTC·AltcoinSherpa·CryptoBullet1: 채점 가능 글 0건.
+
+## 이 가족의 아이디어 파일
+- [2-1-02 NostalgiaForInfinity: 5분봉 다조건 눌림 매수(Freqtrade)](../2-1-github/2-1-02-nfi-multi-condition-dip-buy.md) — 우선순위 2
+- [2-1-03 quant-trading(je-suis-tm): RSI 패턴·볼린저 W·파라볼릭SAR·MACD 백테스트 모음](../2-1-github/2-1-03-quant-trading-indicator-suite.md) — 우선순위 2
+- [2-1-04 intelligent-trading-bot: 머신러닝 신호 생성 파이프라인](../2-1-github/2-1-04-intelligent-trading-bot-ml.md) — 우선순위 1
+- [2-1-05 백테스트 엔진(vectorbt · backtesting.py · Jesse): 3-x 실험실용 도구](../2-1-github/2-1-05-vectorbt-sweep-engines.md) — 우선순위 3
+- [2-3-02 r/algotrading u/goshetovan: Binance 선물 추세추종 886거래 백테스트](../2-3-community/2-3-02-goshetovan-trend-following-886.md) — 우선순위 2
+- [2-3-03 r/algotradingcrypto u/CamundaJenkins: 4h/1d 멀티 플레이북(sweep-reclaim 등)](../2-3-community/2-3-03-camundajenkins-sweep-reclaim-playbooks.md) — 우선순위 4
+- [2-3-05 X @DaviddDotTech: 'Trendhoo v5' BTC 2시간봉 숏 전략 373거래](../2-3-community/2-3-05-daviddtech-trendhoo-2h-short.md) — 우선순위 2
+- [2-3-07 '승률 70~95%' 주장 모음 (전부 unverified): nullregistry · tarvis_trade · 0xJamino 계열](../2-3-community/2-3-07-high-winrate-claims-unverified.md) — 우선순위 1
+- [2-3-08 자기주장 시그널 계정 직접 채점(감사): Winter_wayn · aamon1428 · DavisPips 외](../2-3-community/2-3-08-signal-account-audits.md) — 우선순위 1
+
+## 공통점 (짧게)
+승률이 높다고 주장하는 쪽일수록 손익비·거래 증빙이 비어 있고, 증빙이 있는 쪽은 승률이 20~50%대(손익비로 수익). '승률 80% 검증'은 이번 표본에서 존재하지 않음.
+
+*등급: A=우리가 직접 채점 / B=공개 백테스트(거래 수 제시, 제3자 재현 없음) / C=미검증.*
