@@ -29,6 +29,7 @@
 ## 버린 것 / 코어 제외 (이유)
 - je-suis-tm quant-trading의 RSI 패턴(2-1-03): README에 성과 숫자 없음 + '수수료·슬리피지 0' 가정. 다만 RSI 전략(과매수/과매도·RSI 머리어깨)을 포함하므로 이 가족 대표 항목으로 유지.
 - freqtrade-strategies의 RSI 진입(2-1-07, 예: Strategy003 RSI<28, hlhb RSI 50 돌파): README에 성과 숫자 없음. 단독 진입 신호는 우리 규칙과 충돌 → 참고만.
+- freqtrade SampleStrategy RSI 30/70(2-1-13), cinar RsiStrategy 30/70(2-1-14), Finance rsi_reversion 30/50(2-1-18): 성과 숫자 없음. 단독 진입은 우리 규칙과 충돌 → 참고만.
 - sunilp303 RSI Divergence(TV), blitz_algo RSI 반전: 통계 없음(미검증).
 
 ## 이 가족의 아이디어 파일
@@ -38,6 +39,15 @@
 - [2-1-10 ta(bukosabino): Pandas·NumPy 기술지표 라이브러리(EMA·SMA·RSI)](../2-1-github/2-1-10-bukosabino-ta-indicators.md) — 우선순위 3 · 계산 도구
 - [2-1-11 ta4j: 자바 기술분석·백테스트 라이브러리(EMA·SMA·RSI)](../2-1-github/2-1-11-ta4j-java-indicators.md) — 우선순위 3 · 계산 도구
 - [2-1-12 technicalindicators: TypeScript/JavaScript 실시간 지표(EMA·SMA·RSI)](../2-1-github/2-1-12-technicalindicators-js.md) — 우선순위 2 · 계산 도구
+- [2-1-13 freqtrade: 암호화폐 자동매매 봇 코어(SampleStrategy RSI·TEMA, lookahead-analysis)](../2-1-github/2-1-13-freqtrade-core-sample-rsi.md) — 우선순위 3 · 계산·시험 도구
+- [2-1-14 indicator(cinar): 의존성 없는 Go 스트리밍 기술지표(RSI·SMA·EMA)와 백테스트](../2-1-github/2-1-14-cinar-indicator-rsi.md) — 우선순위 2 · 계산 도구
+- [2-1-15 stock-indicators: .NET 기술지표 라이브러리(EMA·RSI)와 파이썬 래퍼](../2-1-github/2-1-15-stock-indicators-dotnet.md) — 우선순위 2 · 계산 도구
+- [2-1-16 Lean(QuantConnect): 이벤트 기반 알고매매 엔진(Python·C#, RSI·EMA/SMA)](../2-1-github/2-1-16-quantconnect-lean.md) — 우선순위 3 · 계산·시험 도구
+- [2-1-17 FinanceToolkit: 파이썬 재무·기술지표 툴킷(RSI 등 150+)](../2-1-github/2-1-17-financetoolkit.md) — 우선순위 3 · 계산 도구
+- [2-1-18 Finance(shashankvemuri): 파이썬 지표·백테스트(SMA 20/50, RSI 회귀)](../2-1-github/2-1-18-vemuri-finance-ma-rsi.md) — 우선순위 3 · 계산·시험 도구 / 진입 신호 참고만
+- [2-1-19 nautilus_trader: Rust 네이티브 거래 엔진과 EMACross 예제](../2-1-github/2-1-19-nautilus-trader-ema-indicators.md) — 우선순위 3 · 계산·시험 도구
+- [2-1-20 technical(freqtrade): Freqtrade 공식 보조 지표(EMA·DEMA·TEMA·Laguerre RSI)](../2-1-github/2-1-20-freqtrade-technical-ema-indicators.md) — 우선순위 3 · 계산 도구
+- [2-1-21 pandas-ta-classic: pandas-ta 계승 지표 라이브러리(EMA·SMA·RSI 250+)](../2-1-github/2-1-21-pandas-ta-classic-ema-ma-rsi.md) — 우선순위 3 · 계산 도구
 - [2-3-01 Hedonist Reality Check: 인기 전략 30개를 Binance 퍼프 100종에서 정직하게 시험](../2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md) — 우선순위 5
 - [2-3-04 X @s1rozha_: BTC 일봉 RSI 전략 정직한 백테스트 시리즈](../2-3-community/2-3-04-s1rozha-rsi-btc-daily.md) — 우선순위 2
 

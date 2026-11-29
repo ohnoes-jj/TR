@@ -39,6 +39,15 @@
 - [2-1-10 ta(bukosabino): Pandas·NumPy 기술지표 라이브러리(EMA·SMA·RSI)](../2-1-github/2-1-10-bukosabino-ta-indicators.md) — 우선순위 3 · 계산 도구
 - [2-1-11 ta4j: 자바 기술분석·백테스트 라이브러리(EMA·SMA·RSI)](../2-1-github/2-1-11-ta4j-java-indicators.md) — 우선순위 3 · 계산 도구
 - [2-1-12 technicalindicators: TypeScript/JavaScript 실시간 지표(EMA·SMA·RSI)](../2-1-github/2-1-12-technicalindicators-js.md) — 우선순위 2 · 계산 도구
+- [2-1-13 freqtrade: 암호화폐 자동매매 봇 코어(SampleStrategy RSI·TEMA, lookahead-analysis)](../2-1-github/2-1-13-freqtrade-core-sample-rsi.md) — 우선순위 3 · 계산·시험 도구
+- [2-1-14 indicator(cinar): 의존성 없는 Go 스트리밍 기술지표(RSI·SMA·EMA)와 백테스트](../2-1-github/2-1-14-cinar-indicator-rsi.md) — 우선순위 2 · 계산 도구
+- [2-1-15 stock-indicators: .NET 기술지표 라이브러리(EMA·RSI)와 파이썬 래퍼](../2-1-github/2-1-15-stock-indicators-dotnet.md) — 우선순위 2 · 계산 도구
+- [2-1-16 Lean(QuantConnect): 이벤트 기반 알고매매 엔진(Python·C#, RSI·EMA/SMA)](../2-1-github/2-1-16-quantconnect-lean.md) — 우선순위 3 · 계산·시험 도구
+- [2-1-17 FinanceToolkit: 파이썬 재무·기술지표 툴킷(RSI 등 150+)](../2-1-github/2-1-17-financetoolkit.md) — 우선순위 3 · 계산 도구
+- [2-1-18 Finance(shashankvemuri): 파이썬 지표·백테스트(SMA 20/50, RSI 회귀)](../2-1-github/2-1-18-vemuri-finance-ma-rsi.md) — 우선순위 3 · 계산·시험 도구
+- [2-1-19 nautilus_trader: Rust 네이티브 거래 엔진과 EMACross 예제](../2-1-github/2-1-19-nautilus-trader-ema-indicators.md) — 우선순위 3 · 계산·시험 도구
+- [2-1-20 technical(freqtrade): Freqtrade 공식 보조 지표(EMA·DEMA·TEMA·Laguerre RSI)](../2-1-github/2-1-20-freqtrade-technical-ema-indicators.md) — 우선순위 3 · 계산 도구
+- [2-1-21 pandas-ta-classic: pandas-ta 계승 지표 라이브러리(EMA·SMA·RSI 250+)](../2-1-github/2-1-21-pandas-ta-classic-ema-ma-rsi.md) — 우선순위 3 · 계산 도구
 - [2-3-02 r/algotrading u/goshetovan: Binance 선물 추세추종 886거래 백테스트](../2-3-community/2-3-02-goshetovan-trend-following-886.md) — 우선순위 2
 - [2-3-03 r/algotradingcrypto u/CamundaJenkins: 4h/1d 멀티 플레이북(sweep-reclaim 등)](../2-3-community/2-3-03-camundajenkins-sweep-reclaim-playbooks.md) — 우선순위 4
 - [2-3-05 X @DaviddDotTech: 'Trendhoo v5' BTC 2시간봉 숏 전략 373거래](../2-3-community/2-3-05-daviddtech-trendhoo-2h-short.md) — 우선순위 2

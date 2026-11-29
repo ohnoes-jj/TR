@@ -17,26 +17,35 @@
 | 10 | 2-1-09 | backtesting.py: 가벼운 백테스터와 대표 예제 SmaCross | GitHub | 3 | 도구 | [2-1-09-backtesting-py-smacross.md](2-1-github/2-1-09-backtesting-py-smacross.md) |
 | 11 | 2-1-10 | ta(bukosabino): Pandas·NumPy 기술지표 라이브러리(EMA·SMA·RSI) | GitHub | 3 | 도구 | [2-1-10-bukosabino-ta-indicators.md](2-1-github/2-1-10-bukosabino-ta-indicators.md) |
 | 12 | 2-1-11 | ta4j: 자바 기술분석·백테스트 라이브러리(EMA·SMA·RSI) | GitHub | 3 | 도구 | [2-1-11-ta4j-java-indicators.md](2-1-github/2-1-11-ta4j-java-indicators.md) |
-| 13 | 2-2-03 | Fibonacci Pullback and Reversal Zones (BullByte): ATR 스윙 + 피보 구간 + 캔들 확인 | TradingView | 3 | C | [2-2-03-fib-pullback-reversal-zones.md](2-2-tradingview/2-2-03-fib-pullback-reversal-zones.md) |
-| 14 | 2-2-05 | Price and Volume Breakout Buy Strategy (TradeDots): 가격+거래량 동시 돌파 | TradingView | 3 | C | [2-2-05-price-volume-breakout.md](2-2-tradingview/2-2-05-price-volume-breakout.md) |
-| 15 | 2-2-08 | Fair Value Gap Mitigation & Target Zones (PhenLabs): ATR로 거른 FVG + 진입/SL/TP1~3 | TradingView | 3 | C | [2-2-08-fvg-mitigation-target-zones.md](2-2-tradingview/2-2-08-fvg-mitigation-target-zones.md) |
-| 16 | 2-2-09 | Value Area Trail (MarkitTick): 거래량 가치영역 경계를 따라가는 추적선 | TradingView | 3 | C | [2-2-09-value-area-trail.md](2-2-tradingview/2-2-09-value-area-trail.md) |
-| 17 | 2-1-02 | NostalgiaForInfinity: 5분봉 다조건 눌림 매수(Freqtrade) | GitHub | 2 | C | [2-1-02-nfi-multi-condition-dip-buy.md](2-1-github/2-1-02-nfi-multi-condition-dip-buy.md) |
-| 18 | 2-1-03 | quant-trading(je-suis-tm): RSI 패턴·볼린저 W·파라볼릭SAR·MACD 백테스트 모음 | GitHub | 2 | C | [2-1-03-quant-trading-indicator-suite.md](2-1-github/2-1-03-quant-trading-indicator-suite.md) |
-| 19 | 2-1-07 | freqtrade-strategies: Freqtrade 공식 전략 모음(RSI·이평 진입/청산·하이퍼옵트 템플릿) | GitHub | 2 | C | [2-1-07-freqtrade-strategies-rsi.md](2-1-github/2-1-07-freqtrade-strategies-rsi.md) |
-| 20 | 2-1-12 | technicalindicators: TypeScript/JavaScript 실시간 지표(EMA·SMA·RSI) | GitHub | 2 | 도구 | [2-1-12-technicalindicators-js.md](2-1-github/2-1-12-technicalindicators-js.md) |
-| 21 | 2-2-07 | SuperIchi Strategy (kevinmck100): 일목균형표 5조건 + 눌림 후 재진입 | TradingView | 2 | C | [2-2-07-superichi-strategy.md](2-2-tradingview/2-2-07-superichi-strategy.md) |
-| 22 | 2-2-10 | Strategy: HMA 50 + Supertrend Sniper (Gustav_Rex) | TradingView | 2 | C | [2-2-10-hma50-supertrend-sniper.md](2-2-tradingview/2-2-10-hma50-supertrend-sniper.md) |
-| 23 | 2-2-12 | Stochastic Z-Score Oscillator Strategy (TradeDots): Z-점수 + 스토캐스틱 반전 | TradingView | 2 | C | [2-2-12-stochastic-zscore.md](2-2-tradingview/2-2-12-stochastic-zscore.md) |
-| 24 | 2-3-02 | r/algotrading u/goshetovan: Binance 선물 추세추종 886거래 백테스트 | X/Reddit/웹 | 2 | B | [2-3-02-goshetovan-trend-following-886.md](2-3-community/2-3-02-goshetovan-trend-following-886.md) |
-| 25 | 2-3-04 | X @s1rozha_: BTC 일봉 RSI 전략 정직한 백테스트 시리즈 | X/Reddit/웹 | 2 | B | [2-3-04-s1rozha-rsi-btc-daily.md](2-3-community/2-3-04-s1rozha-rsi-btc-daily.md) |
-| 26 | 2-3-05 | X @DaviddDotTech: 'Trendhoo v5' BTC 2시간봉 숏 전략 373거래 | X/Reddit/웹 | 2 | B | [2-3-05-daviddtech-trendhoo-2h-short.md](2-3-community/2-3-05-daviddtech-trendhoo-2h-short.md) |
-| 27 | 2-3-06 | X @CryptoPatel: BTC 유동성 훑기(SMC) 로드맵 — 채점 불가 사례 | X/Reddit/웹 | 2 | C | [2-3-06-cryptopatel-smc-roadmap.md](2-3-community/2-3-06-cryptopatel-smc-roadmap.md) |
-| 28 | 2-1-04 | intelligent-trading-bot: 머신러닝 신호 생성 파이프라인 | GitHub | 1 | C | [2-1-04-intelligent-trading-bot-ml.md](2-1-github/2-1-04-intelligent-trading-bot-ml.md) |
-| 29 | 2-2-04 | [STRATEGY][RS] ZigZag PA Strategy V4.1 (RicardoSantos): 지그재그 + 피보 범위 전략 | TradingView | 1 | C | [2-2-04-zigzag-pa-fib-strategy.md](2-2-tradingview/2-2-04-zigzag-pa-fib-strategy.md) |
-| 30 | 2-2-06 | Trendline Breaks with Multi Fibonacci Supertrend (FibonacciFlux) | TradingView | 1 | C | [2-2-06-trendline-breaks-multi-fib-supertrend.md](2-2-tradingview/2-2-06-trendline-breaks-multi-fib-supertrend.md) |
-| 31 | 2-3-07 | '승률 70~95%' 주장 모음 (전부 unverified): nullregistry · tarvis_trade · 0xJamino 계열 | X/Reddit/웹 | 1 | C | [2-3-07-high-winrate-claims-unverified.md](2-3-community/2-3-07-high-winrate-claims-unverified.md) |
-| 32 | 2-3-08 | 자기주장 시그널 계정 직접 채점(감사): Winter_wayn · aamon1428 · DavisPips 외 | X/Reddit/웹 | 1 | A | [2-3-08-signal-account-audits.md](2-3-community/2-3-08-signal-account-audits.md) |
+| 13 | 2-1-13 | freqtrade: 암호화폐 자동매매 봇 코어(SampleStrategy RSI·TEMA, lookahead-analysis) | GitHub | 3 | 도구 | [2-1-13-freqtrade-core-sample-rsi.md](2-1-github/2-1-13-freqtrade-core-sample-rsi.md) |
+| 14 | 2-1-16 | Lean(QuantConnect): 이벤트 기반 알고매매 엔진(Python·C#, RSI·EMA/SMA) | GitHub | 3 | 도구 | [2-1-16-quantconnect-lean.md](2-1-github/2-1-16-quantconnect-lean.md) |
+| 15 | 2-1-17 | FinanceToolkit: 파이썬 재무·기술지표 툴킷(RSI 등 150+) | GitHub | 3 | 도구 | [2-1-17-financetoolkit.md](2-1-github/2-1-17-financetoolkit.md) |
+| 16 | 2-1-18 | Finance(shashankvemuri): 파이썬 지표·백테스트(SMA 20/50, RSI 회귀) | GitHub | 3 | 도구 | [2-1-18-vemuri-finance-ma-rsi.md](2-1-github/2-1-18-vemuri-finance-ma-rsi.md) |
+| 17 | 2-1-19 | nautilus_trader: Rust 네이티브 거래 엔진과 EMACross 예제 | GitHub | 3 | 도구 | [2-1-19-nautilus-trader-ema-indicators.md](2-1-github/2-1-19-nautilus-trader-ema-indicators.md) |
+| 18 | 2-1-20 | technical(freqtrade): Freqtrade 공식 보조 지표(EMA·DEMA·TEMA·Laguerre RSI) | GitHub | 3 | 도구 | [2-1-20-freqtrade-technical-ema-indicators.md](2-1-github/2-1-20-freqtrade-technical-ema-indicators.md) |
+| 19 | 2-1-21 | pandas-ta-classic: pandas-ta 계승 지표 라이브러리(EMA·SMA·RSI 250+) | GitHub | 3 | 도구 | [2-1-21-pandas-ta-classic-ema-ma-rsi.md](2-1-github/2-1-21-pandas-ta-classic-ema-ma-rsi.md) |
+| 20 | 2-2-03 | Fibonacci Pullback and Reversal Zones (BullByte): ATR 스윙 + 피보 구간 + 캔들 확인 | TradingView | 3 | C | [2-2-03-fib-pullback-reversal-zones.md](2-2-tradingview/2-2-03-fib-pullback-reversal-zones.md) |
+| 21 | 2-2-05 | Price and Volume Breakout Buy Strategy (TradeDots): 가격+거래량 동시 돌파 | TradingView | 3 | C | [2-2-05-price-volume-breakout.md](2-2-tradingview/2-2-05-price-volume-breakout.md) |
+| 22 | 2-2-08 | Fair Value Gap Mitigation & Target Zones (PhenLabs): ATR로 거른 FVG + 진입/SL/TP1~3 | TradingView | 3 | C | [2-2-08-fvg-mitigation-target-zones.md](2-2-tradingview/2-2-08-fvg-mitigation-target-zones.md) |
+| 23 | 2-2-09 | Value Area Trail (MarkitTick): 거래량 가치영역 경계를 따라가는 추적선 | TradingView | 3 | C | [2-2-09-value-area-trail.md](2-2-tradingview/2-2-09-value-area-trail.md) |
+| 24 | 2-1-02 | NostalgiaForInfinity: 5분봉 다조건 눌림 매수(Freqtrade) | GitHub | 2 | C | [2-1-02-nfi-multi-condition-dip-buy.md](2-1-github/2-1-02-nfi-multi-condition-dip-buy.md) |
+| 25 | 2-1-03 | quant-trading(je-suis-tm): RSI 패턴·볼린저 W·파라볼릭SAR·MACD 백테스트 모음 | GitHub | 2 | C | [2-1-03-quant-trading-indicator-suite.md](2-1-github/2-1-03-quant-trading-indicator-suite.md) |
+| 26 | 2-1-07 | freqtrade-strategies: Freqtrade 공식 전략 모음(RSI·이평 진입/청산·하이퍼옵트 템플릿) | GitHub | 2 | C | [2-1-07-freqtrade-strategies-rsi.md](2-1-github/2-1-07-freqtrade-strategies-rsi.md) |
+| 27 | 2-1-12 | technicalindicators: TypeScript/JavaScript 실시간 지표(EMA·SMA·RSI) | GitHub | 2 | 도구 | [2-1-12-technicalindicators-js.md](2-1-github/2-1-12-technicalindicators-js.md) |
+| 28 | 2-1-14 | indicator(cinar): 의존성 없는 Go 스트리밍 기술지표(RSI·SMA·EMA)와 백테스트 | GitHub | 2 | 도구 | [2-1-14-cinar-indicator-rsi.md](2-1-github/2-1-14-cinar-indicator-rsi.md) |
+| 29 | 2-1-15 | stock-indicators: .NET 기술지표 라이브러리(EMA·RSI)와 파이썬 래퍼 | GitHub | 2 | 도구 | [2-1-15-stock-indicators-dotnet.md](2-1-github/2-1-15-stock-indicators-dotnet.md) |
+| 30 | 2-2-07 | SuperIchi Strategy (kevinmck100): 일목균형표 5조건 + 눌림 후 재진입 | TradingView | 2 | C | [2-2-07-superichi-strategy.md](2-2-tradingview/2-2-07-superichi-strategy.md) |
+| 31 | 2-2-10 | Strategy: HMA 50 + Supertrend Sniper (Gustav_Rex) | TradingView | 2 | C | [2-2-10-hma50-supertrend-sniper.md](2-2-tradingview/2-2-10-hma50-supertrend-sniper.md) |
+| 32 | 2-2-12 | Stochastic Z-Score Oscillator Strategy (TradeDots): Z-점수 + 스토캐스틱 반전 | TradingView | 2 | C | [2-2-12-stochastic-zscore.md](2-2-tradingview/2-2-12-stochastic-zscore.md) |
+| 33 | 2-3-02 | r/algotrading u/goshetovan: Binance 선물 추세추종 886거래 백테스트 | X/Reddit/웹 | 2 | B | [2-3-02-goshetovan-trend-following-886.md](2-3-community/2-3-02-goshetovan-trend-following-886.md) |
+| 34 | 2-3-04 | X @s1rozha_: BTC 일봉 RSI 전략 정직한 백테스트 시리즈 | X/Reddit/웹 | 2 | B | [2-3-04-s1rozha-rsi-btc-daily.md](2-3-community/2-3-04-s1rozha-rsi-btc-daily.md) |
+| 35 | 2-3-05 | X @DaviddDotTech: 'Trendhoo v5' BTC 2시간봉 숏 전략 373거래 | X/Reddit/웹 | 2 | B | [2-3-05-daviddtech-trendhoo-2h-short.md](2-3-community/2-3-05-daviddtech-trendhoo-2h-short.md) |
+| 36 | 2-3-06 | X @CryptoPatel: BTC 유동성 훑기(SMC) 로드맵 — 채점 불가 사례 | X/Reddit/웹 | 2 | C | [2-3-06-cryptopatel-smc-roadmap.md](2-3-community/2-3-06-cryptopatel-smc-roadmap.md) |
+| 37 | 2-1-04 | intelligent-trading-bot: 머신러닝 신호 생성 파이프라인 | GitHub | 1 | C | [2-1-04-intelligent-trading-bot-ml.md](2-1-github/2-1-04-intelligent-trading-bot-ml.md) |
+| 38 | 2-2-04 | [STRATEGY][RS] ZigZag PA Strategy V4.1 (RicardoSantos): 지그재그 + 피보 범위 전략 | TradingView | 1 | C | [2-2-04-zigzag-pa-fib-strategy.md](2-2-tradingview/2-2-04-zigzag-pa-fib-strategy.md) |
+| 39 | 2-2-06 | Trendline Breaks with Multi Fibonacci Supertrend (FibonacciFlux) | TradingView | 1 | C | [2-2-06-trendline-breaks-multi-fib-supertrend.md](2-2-tradingview/2-2-06-trendline-breaks-multi-fib-supertrend.md) |
+| 40 | 2-3-07 | '승률 70~95%' 주장 모음 (전부 unverified): nullregistry · tarvis_trade · 0xJamino 계열 | X/Reddit/웹 | 1 | C | [2-3-07-high-winrate-claims-unverified.md](2-3-community/2-3-07-high-winrate-claims-unverified.md) |
+| 41 | 2-3-08 | 자기주장 시그널 계정 직접 채점(감사): Winter_wayn · aamon1428 · DavisPips 외 | X/Reddit/웹 | 1 | A | [2-3-08-signal-account-audits.md](2-3-community/2-3-08-signal-account-audits.md) |
 
 ## 먼저 백테스트할 TOP 5 (이유)
 1. **2-2-01 투터치 유동성 풀 (+ 2-1-01 swing/liquidity)** — 우리 핵심 규칙(≥2터치)의 직접 변형. '같은 눌림 안의 터치는 1회'(최소 이탈거리)로 독립성을 보장하는 방식이 우리 '8시간 간격+서로 다른 날'보다 나은지 비교. 데이터 OHLCV만으로 가능, 가장 싸고 우리 알고리즘에 바로 연결.
