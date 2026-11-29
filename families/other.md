@@ -48,6 +48,7 @@
 - [2-1-19 nautilus_trader: Rust 네이티브 거래 엔진과 EMACross 예제](../2-1-github/2-1-19-nautilus-trader-ema-indicators.md) — 우선순위 3 · 계산·시험 도구
 - [2-1-20 technical(freqtrade): Freqtrade 공식 보조 지표(EMA·DEMA·TEMA·Laguerre RSI)](../2-1-github/2-1-20-freqtrade-technical-ema-indicators.md) — 우선순위 3 · 계산 도구
 - [2-1-21 pandas-ta-classic: pandas-ta 계승 지표 라이브러리(EMA·SMA·RSI 250+)](../2-1-github/2-1-21-pandas-ta-classic-ema-ma-rsi.md) — 우선순위 3 · 계산 도구
+- [2-1-22 ElliottWaveAnalyzer (drstevendev): 완성된 OHLC 차트의 엘리엇 모노웨이브 스캐너](../2-1-github/2-1-22-elliottwaveanalyzer.md) — 우선순위 2 · 계산 도구
 - [2-3-02 r/algotrading u/goshetovan: Binance 선물 추세추종 886거래 백테스트](../2-3-community/2-3-02-goshetovan-trend-following-886.md) — 우선순위 2
 - [2-3-03 r/algotradingcrypto u/CamundaJenkins: 4h/1d 멀티 플레이북(sweep-reclaim 등)](../2-3-community/2-3-03-camundajenkins-sweep-reclaim-playbooks.md) — 우선순위 4
 - [2-3-05 X @DaviddDotTech: 'Trendhoo v5' BTC 2시간봉 숏 전략 373거래](../2-3-community/2-3-05-daviddtech-trendhoo-2h-short.md) — 우선순위 2

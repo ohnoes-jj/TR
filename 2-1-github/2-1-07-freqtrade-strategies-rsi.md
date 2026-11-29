@@ -28,3 +28,5 @@ README에 교육용·손실 위험 면책이 있고, 성과 숫자는 README에�
 
 ---
 *작성: 2026-11-30 · 숫자는 출처(api.github.com)에서 읽은 그대로이며, 읽지 못한 값은 'unknown'으로 표기. 코드는 실행하지 않음.*
+
+추가 메모 (2026-11-30): 공식 전략 모음에는 거래량 확인 예가 있다. Strategy004는 `volume.rolling(12).mean()`(파일 주석이 전체 데이터프레임 `.mean()`을 룩어헤드로 경고하고 롤링으로 바꿈), Strategy005는 `volume > volume.rolling(buy_volumeAVG, 기본 70·하이퍼옵트 기본 150).mean() * 4`, TrendRiderStrategy는 `volume_ratio`(volume / EMA(volume, 20), 매수 기본 1.3)와 `OBV > EMA(OBV, 20)`. 검토한 공식 전략 파일에서 롤링 VWAP 구현은 확인하지 못했다.

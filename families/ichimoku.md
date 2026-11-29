@@ -14,10 +14,13 @@
 ## 버린 것 / 코어 제외 (이유)
 - kevinmck100 SuperIchi(2-2-07), Gabremoku Ichimoku Trend Oscillator, Itto Ryu Ichimoku: 읽을 수 있는 통계 없음(미검증).
 - 일목 5조건 전체를 정직하게 시험한 공개 자료는 이번 조사에서 **찾지 못함**.
+- 요청한 제목 'Crypto 20/60/120/30 Ichimoku Cloud Strategy'는 해당 제목의 스크립트 페이지를 확인하지 못해 등재하지 않음. 가까운 지표 `IchimokuCloud-20,60,120,30`(jatz)는 설명 거의 없는 2018년 지표라 이번엔 넣지 않음.
 
 ## 이 가족의 아이디어 파일
 - [2-2-07 SuperIchi Strategy (kevinmck100): 일목균형표 5조건 + 눌림 후 재진입](../2-2-tradingview/2-2-07-superichi-strategy.md) — 우선순위 2
 - [2-3-01 Hedonist Reality Check: 인기 전략 30개를 Binance 퍼프 100종에서 정직하게 시험](../2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md) — 우선순위 5
+- [2-1-20 technical(freqtrade): Freqtrade 공식 보조 지표(EMA·DEMA·TEMA·Laguerre RSI)](../2-1-github/2-1-20-freqtrade-technical-ema-indicators.md) — 우선순위 3 · 계산 도구. `ichimoku()`의 `chikou_span = dataframe["close"].shift(-displacement + 1)`는 미래 종가(룩어헤드). 전환·기준·구름(과거 데이터만 쓰는 부분)만 쓸 것.
+- [2-1-21 pandas-ta-classic: pandas-ta 계승 지표 라이브러리(EMA·SMA·RSI 250+)](../2-1-github/2-1-21-pandas-ta-classic-ema-ma-rsi.md) — 우선순위 3 · 계산 도구. 원저장소 `twopirllc/pandas-ta`는 2026-11-30 기준 GitHub 404. 계승판 `ichimoku`는 `lookahead=False`가 아니면 `chikou_span = close.shift(-kijun)` 룩어헤드.
 
 ## 공통점 (짧게)
 TK 교차 단독은 우위 없음. 구름 경계는 터치 이력이 없어 우리 지지 점수에는 직접 못 넣음.

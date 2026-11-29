@@ -38,6 +38,7 @@
 - [2-1-19 nautilus_trader: Rust 네이티브 거래 엔진과 EMACross 예제](../2-1-github/2-1-19-nautilus-trader-ema-indicators.md) — 우선순위 3 · 계산·시험 도구 / 추세 필터 참고
 - [2-1-20 technical(freqtrade): Freqtrade 공식 보조 지표(EMA·DEMA·TEMA·Laguerre RSI)](../2-1-github/2-1-20-freqtrade-technical-ema-indicators.md) — 우선순위 3 · 계산 도구
 - [2-1-21 pandas-ta-classic: pandas-ta 계승 지표 라이브러리(EMA·SMA·RSI 250+)](../2-1-github/2-1-21-pandas-ta-classic-ema-ma-rsi.md) — 우선순위 3 · 계산 도구
+- [2-2-14 Elliott Wave Oscillator (EWO): SMA 5와 SMA 35의 차이 오실레이터](../2-2-tradingview/2-2-14-elliott-wave-oscillator-ewo.md) — 우선순위 2 · 모멘텀 필터 참고만
 - [2-2-10 Strategy: HMA 50 + Supertrend Sniper (Gustav_Rex)](../2-2-tradingview/2-2-10-hma50-supertrend-sniper.md) — 우선순위 2
 - [2-2-11 Multi-Timeframe Trend Ribbon & Pullback Signals (PhenLabs): 효율비율 '횡보 잠금'](../2-2-tradingview/2-2-11-mtf-trend-ribbon-pullback.md) — 우선순위 4
 - [2-3-01 Hedonist Reality Check: 인기 전략 30개를 Binance 퍼프 100종에서 정직하게 시험](../2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md) — 우선순위 5

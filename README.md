@@ -10,14 +10,14 @@
 ## 번호 규칙
 | 번호 | 폴더 | 내용 |
 |---|---|---|
-| 2-1 | `2-1-github/` | GitHub 오픈소스(전략·엔진·라이브러리) — 21개 |
-| 2-2 | `2-2-tradingview/` | TradingView 인기 스크립트 — 12개 |
+| 2-1 | `2-1-github/` | GitHub 오픈소스(전략·엔진·라이브러리) — 22개 |
+| 2-2 | `2-2-tradingview/` | TradingView 인기 스크립트 — 15개 |
 | 2-3 | `2-3-community/` | X/Reddit/웹 커뮤니티 — 8개 (+ `audits/` 직접 채점) |
 아이디어 파일 이름: `2-1-01-<slug>.md`, `2-2-01-…`, `2-3-01-…`
 
 ## 찾는 순서
 1. [`index.md`](index.md) — 전체 순위표 + 먼저 백테스트할 TOP 5
-2. [`classification.md`](classification.md) — 방법 가족별 분류(추세선·피보·이평·RSI·스토캐스틱·일목·지지저항/구조·거래량·ATR·기타)
+2. [`classification.md`](classification.md) — 방법 가족별 분류(추세선·피보·이평·RSI·스토캐스틱·일목·엘리엇·지지저항/구조·거래량·ATR·기타)
 3. [`families/`](families/) — 가족별 **선별** 파일(80% 검증 기준으로 솎음; 통과 0개, 증거를 각각 따로 기록)
 4. [`2-3-community/audits/README.md`](2-3-community/audits/README.md) — 자기주장 계정을 내가 직접 채점한 결과
 
@@ -38,6 +38,7 @@
 - GitHub: api.github.com(별·마지막 push·라이선스·README) — 2026-11-28
 - GitHub 추가 조사(2-1-06~12, RSI·MA·EMA 계산 도구/예제): api.github.com — 2026-11-30
 - GitHub 추가 조사(2-1-13~21, RSI·MA·EMA 엔진/지표 9개): api.github.com — 2026-11-30
+- GitHub·TradingView 추가 조사(2-1-22, 2-2-13~15, 엘리엇 파동·일목·거래량): api.github.com·스크립트/도움말 페이지 — 2026-11-30
 - TradingView: 스크립트 목록·설명 페이지(부스트·댓글) — 2026-11-28. **전략 테스터 통계(승률 등)는 자바스크립트로 그려져 읽을 수 없었음** → TV 12개는 모두 C 등급.
 - X: 검색 API(좋아요·조회·팔로워 수치는 `public_metrics`) — 2026-11-28
 - Reddit: 직접 .json/old/RSS 접근은 막혀서(403/404/429) 검색 결과 본문으로 읽음 — 점수·댓글 수는 검색 스니펫 기준

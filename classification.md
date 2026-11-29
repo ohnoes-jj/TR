@@ -6,14 +6,15 @@
 |---|---|---|---|
 | 추세선/돌파 | 대각선 추세선·박스 돌파, 가격/거래량 돌파 | [2-2-05](2-2-tradingview/2-2-05-price-volume-breakout.md), [2-2-06](2-2-tradingview/2-2-06-trendline-breaks-multi-fib-supertrend.md) | [families/trendline.md](families/trendline.md) |
 | 피보나치 | 스윙 되돌림 구간(0.5~0.786), 확장 목표 | [2-2-03](2-2-tradingview/2-2-03-fib-pullback-reversal-zones.md), [2-2-04](2-2-tradingview/2-2-04-zigzag-pa-fib-strategy.md), [2-2-06](2-2-tradingview/2-2-06-trendline-breaks-multi-fib-supertrend.md), [2-3-01](2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md) | [families/fibonacci.md](families/fibonacci.md) |
-| 이동평균 | EMA/HMA 교차·리본·눌림, SMA 크로스오버 예제, EMA/SMA 계산 도구 | [2-1-03](2-1-github/2-1-03-quant-trading-indicator-suite.md), [2-1-05](2-1-github/2-1-05-vectorbt-sweep-engines.md), [2-1-06](2-1-github/2-1-06-talib-python-indicators.md), [2-1-07](2-1-github/2-1-07-freqtrade-strategies-rsi.md), [2-1-08](2-1-github/2-1-08-backtrader-sma-crossover.md), [2-1-09](2-1-github/2-1-09-backtesting-py-smacross.md), [2-1-10](2-1-github/2-1-10-bukosabino-ta-indicators.md), [2-1-11](2-1-github/2-1-11-ta4j-java-indicators.md), [2-1-12](2-1-github/2-1-12-technicalindicators-js.md), [2-1-13](2-1-github/2-1-13-freqtrade-core-sample-rsi.md), [2-1-14](2-1-github/2-1-14-cinar-indicator-rsi.md), [2-1-15](2-1-github/2-1-15-stock-indicators-dotnet.md), [2-1-16](2-1-github/2-1-16-quantconnect-lean.md), [2-1-17](2-1-github/2-1-17-financetoolkit.md), [2-1-18](2-1-github/2-1-18-vemuri-finance-ma-rsi.md), [2-1-19](2-1-github/2-1-19-nautilus-trader-ema-indicators.md), [2-1-20](2-1-github/2-1-20-freqtrade-technical-ema-indicators.md), [2-1-21](2-1-github/2-1-21-pandas-ta-classic-ema-ma-rsi.md), [2-2-10](2-2-tradingview/2-2-10-hma50-supertrend-sniper.md), [2-2-11](2-2-tradingview/2-2-11-mtf-trend-ribbon-pullback.md), [2-3-01](2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md) | [families/moving-average.md](families/moving-average.md) |
+| 이동평균 | EMA/HMA 교차·리본·눌림, SMA 크로스오버 예제, EMA/SMA 계산 도구 | [2-1-03](2-1-github/2-1-03-quant-trading-indicator-suite.md), [2-1-05](2-1-github/2-1-05-vectorbt-sweep-engines.md), [2-1-06](2-1-github/2-1-06-talib-python-indicators.md), [2-1-07](2-1-github/2-1-07-freqtrade-strategies-rsi.md), [2-1-08](2-1-github/2-1-08-backtrader-sma-crossover.md), [2-1-09](2-1-github/2-1-09-backtesting-py-smacross.md), [2-1-10](2-1-github/2-1-10-bukosabino-ta-indicators.md), [2-1-11](2-1-github/2-1-11-ta4j-java-indicators.md), [2-1-12](2-1-github/2-1-12-technicalindicators-js.md), [2-1-13](2-1-github/2-1-13-freqtrade-core-sample-rsi.md), [2-1-14](2-1-github/2-1-14-cinar-indicator-rsi.md), [2-1-15](2-1-github/2-1-15-stock-indicators-dotnet.md), [2-1-16](2-1-github/2-1-16-quantconnect-lean.md), [2-1-17](2-1-github/2-1-17-financetoolkit.md), [2-1-18](2-1-github/2-1-18-vemuri-finance-ma-rsi.md), [2-1-19](2-1-github/2-1-19-nautilus-trader-ema-indicators.md), [2-1-20](2-1-github/2-1-20-freqtrade-technical-ema-indicators.md), [2-1-21](2-1-github/2-1-21-pandas-ta-classic-ema-ma-rsi.md), [2-2-14](2-2-tradingview/2-2-14-elliott-wave-oscillator-ewo.md), [2-2-10](2-2-tradingview/2-2-10-hma50-supertrend-sniper.md), [2-2-11](2-2-tradingview/2-2-11-mtf-trend-ribbon-pullback.md), [2-3-01](2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md) | [families/moving-average.md](families/moving-average.md) |
 | RSI | 과매도 반등, 다이버전스, RSI 패턴, RSI 계산 도구 | [2-1-03](2-1-github/2-1-03-quant-trading-indicator-suite.md), [2-1-06](2-1-github/2-1-06-talib-python-indicators.md), [2-1-07](2-1-github/2-1-07-freqtrade-strategies-rsi.md), [2-1-10](2-1-github/2-1-10-bukosabino-ta-indicators.md), [2-1-11](2-1-github/2-1-11-ta4j-java-indicators.md), [2-1-12](2-1-github/2-1-12-technicalindicators-js.md), [2-1-13](2-1-github/2-1-13-freqtrade-core-sample-rsi.md), [2-1-14](2-1-github/2-1-14-cinar-indicator-rsi.md), [2-1-15](2-1-github/2-1-15-stock-indicators-dotnet.md), [2-1-16](2-1-github/2-1-16-quantconnect-lean.md), [2-1-17](2-1-github/2-1-17-financetoolkit.md), [2-1-18](2-1-github/2-1-18-vemuri-finance-ma-rsi.md), [2-1-19](2-1-github/2-1-19-nautilus-trader-ema-indicators.md), [2-1-20](2-1-github/2-1-20-freqtrade-technical-ema-indicators.md), [2-1-21](2-1-github/2-1-21-pandas-ta-classic-ema-ma-rsi.md), [2-3-01](2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md), [2-3-04](2-3-community/2-3-04-s1rozha-rsi-btc-daily.md) | [families/rsi.md](families/rsi.md) |
 | 스토캐스틱 | 과매도/과매수 교차, Z-score 결합 | [2-2-12](2-2-tradingview/2-2-12-stochastic-zscore.md) | [families/stochastic.md](families/stochastic.md) |
-| 일목구름 | 전환·기준선, 구름 위/아래, 5조건 | [2-2-07](2-2-tradingview/2-2-07-superichi-strategy.md), [2-3-01](2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md) | [families/ichimoku.md](families/ichimoku.md) |
+| 일목구름 | 전환·기준선, 구름 위/아래, 5조건 | [2-2-07](2-2-tradingview/2-2-07-superichi-strategy.md), [2-3-01](2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md), [2-1-20](2-1-github/2-1-20-freqtrade-technical-ema-indicators.md), [2-1-21](2-1-github/2-1-21-pandas-ta-classic-ema-ma-rsi.md) | [families/ichimoku.md](families/ichimoku.md) |
+| 엘리엇 파동 | 5파·ABC 자동 카운트, 모노웨이브 스캐너, EWO(SMA 차이) | [2-1-22](2-1-github/2-1-22-elliottwaveanalyzer.md), [2-2-13](2-2-tradingview/2-2-13-luxalgo-elliott-wave.md), [2-2-14](2-2-tradingview/2-2-14-elliott-wave-oscillator-ewo.md) | [families/elliott-wave.md](families/elliott-wave.md) |
 | 지지·저항 / 시장구조(유동성·BOS·FVG) | 스윙 저점 군집·2터치 풀·BOS/CHoCH·FVG·오더블록·sweep-reclaim | [2-1-01](2-1-github/2-1-01-smc-swing-liquidity-bos.md), [2-2-01](2-2-tradingview/2-2-01-two-touch-liquidity-pools.md), [2-2-02](2-2-tradingview/2-2-02-quantverge-sr-channels.md), [2-2-03](2-2-tradingview/2-2-03-fib-pullback-reversal-zones.md), [2-2-08](2-2-tradingview/2-2-08-fvg-mitigation-target-zones.md), [2-3-01](2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md), [2-3-03](2-3-community/2-3-03-camundajenkins-sweep-reclaim-playbooks.md), [2-3-06](2-3-community/2-3-06-cryptopatel-smc-roadmap.md) | [families/support-resistance-structure.md](families/support-resistance-structure.md) |
-| 거래량 / 볼륨프로파일 | 가치영역·POC·LVN, 거래량 돌파 | [2-2-05](2-2-tradingview/2-2-05-price-volume-breakout.md), [2-2-09](2-2-tradingview/2-2-09-value-area-trail.md) | [families/volume-profile.md](families/volume-profile.md) |
+| 거래량 / 볼륨프로파일 | 가치영역·POC·LVN, 거래량 돌파, 거래량 확인 필터 | [2-2-05](2-2-tradingview/2-2-05-price-volume-breakout.md), [2-2-09](2-2-tradingview/2-2-09-value-area-trail.md), [2-2-15](2-2-tradingview/2-2-15-volume-profile-fixed-range.md), [2-1-06](2-1-github/2-1-06-talib-python-indicators.md), [2-1-07](2-1-github/2-1-07-freqtrade-strategies-rsi.md) | [families/volume-profile.md](families/volume-profile.md) |
 | ATR / 변동성 | ATR 손절·밴드·횡보 필터·점수화 | [2-1-03](2-1-github/2-1-03-quant-trading-indicator-suite.md), [2-2-02](2-2-tradingview/2-2-02-quantverge-sr-channels.md), [2-2-03](2-2-tradingview/2-2-03-fib-pullback-reversal-zones.md), [2-2-06](2-2-tradingview/2-2-06-trendline-breaks-multi-fib-supertrend.md), [2-2-08](2-2-tradingview/2-2-08-fvg-mitigation-target-zones.md), [2-2-10](2-2-tradingview/2-2-10-hma50-supertrend-sniper.md), [2-2-11](2-2-tradingview/2-2-11-mtf-trend-ribbon-pullback.md), [2-3-01](2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md) | [families/atr-volatility.md](families/atr-volatility.md) |
-| 기타(ML·마켓메이킹·도구·검증 방법론 등) | ML 신호, 마켓메이킹, 도구, 검증 방법론, 감사 결과 | [2-1-02](2-1-github/2-1-02-nfi-multi-condition-dip-buy.md), [2-1-03](2-1-github/2-1-03-quant-trading-indicator-suite.md), [2-1-04](2-1-github/2-1-04-intelligent-trading-bot-ml.md), [2-1-05](2-1-github/2-1-05-vectorbt-sweep-engines.md), [2-1-06](2-1-github/2-1-06-talib-python-indicators.md), [2-1-07](2-1-github/2-1-07-freqtrade-strategies-rsi.md), [2-1-08](2-1-github/2-1-08-backtrader-sma-crossover.md), [2-1-09](2-1-github/2-1-09-backtesting-py-smacross.md), [2-1-10](2-1-github/2-1-10-bukosabino-ta-indicators.md), [2-1-11](2-1-github/2-1-11-ta4j-java-indicators.md), [2-1-12](2-1-github/2-1-12-technicalindicators-js.md), [2-1-13](2-1-github/2-1-13-freqtrade-core-sample-rsi.md), [2-1-14](2-1-github/2-1-14-cinar-indicator-rsi.md), [2-1-15](2-1-github/2-1-15-stock-indicators-dotnet.md), [2-1-16](2-1-github/2-1-16-quantconnect-lean.md), [2-1-17](2-1-github/2-1-17-financetoolkit.md), [2-1-18](2-1-github/2-1-18-vemuri-finance-ma-rsi.md), [2-1-19](2-1-github/2-1-19-nautilus-trader-ema-indicators.md), [2-1-20](2-1-github/2-1-20-freqtrade-technical-ema-indicators.md), [2-1-21](2-1-github/2-1-21-pandas-ta-classic-ema-ma-rsi.md), [2-3-02](2-3-community/2-3-02-goshetovan-trend-following-886.md), [2-3-03](2-3-community/2-3-03-camundajenkins-sweep-reclaim-playbooks.md), [2-3-05](2-3-community/2-3-05-daviddtech-trendhoo-2h-short.md), [2-3-07](2-3-community/2-3-07-high-winrate-claims-unverified.md), [2-3-08](2-3-community/2-3-08-signal-account-audits.md) | [families/other.md](families/other.md) |
+| 기타(ML·마켓메이킹·도구·검증 방법론 등) | ML 신호, 마켓메이킹, 도구, 검증 방법론, 감사 결과 | [2-1-02](2-1-github/2-1-02-nfi-multi-condition-dip-buy.md), [2-1-03](2-1-github/2-1-03-quant-trading-indicator-suite.md), [2-1-04](2-1-github/2-1-04-intelligent-trading-bot-ml.md), [2-1-05](2-1-github/2-1-05-vectorbt-sweep-engines.md), [2-1-06](2-1-github/2-1-06-talib-python-indicators.md), [2-1-07](2-1-github/2-1-07-freqtrade-strategies-rsi.md), [2-1-08](2-1-github/2-1-08-backtrader-sma-crossover.md), [2-1-09](2-1-github/2-1-09-backtesting-py-smacross.md), [2-1-10](2-1-github/2-1-10-bukosabino-ta-indicators.md), [2-1-11](2-1-github/2-1-11-ta4j-java-indicators.md), [2-1-12](2-1-github/2-1-12-technicalindicators-js.md), [2-1-13](2-1-github/2-1-13-freqtrade-core-sample-rsi.md), [2-1-14](2-1-github/2-1-14-cinar-indicator-rsi.md), [2-1-15](2-1-github/2-1-15-stock-indicators-dotnet.md), [2-1-16](2-1-github/2-1-16-quantconnect-lean.md), [2-1-17](2-1-github/2-1-17-financetoolkit.md), [2-1-18](2-1-github/2-1-18-vemuri-finance-ma-rsi.md), [2-1-19](2-1-github/2-1-19-nautilus-trader-ema-indicators.md), [2-1-20](2-1-github/2-1-20-freqtrade-technical-ema-indicators.md), [2-1-21](2-1-github/2-1-21-pandas-ta-classic-ema-ma-rsi.md), [2-1-22](2-1-github/2-1-22-elliottwaveanalyzer.md), [2-3-02](2-3-community/2-3-02-goshetovan-trend-following-886.md), [2-3-03](2-3-community/2-3-03-camundajenkins-sweep-reclaim-playbooks.md), [2-3-05](2-3-community/2-3-05-daviddtech-trendhoo-2h-short.md), [2-3-07](2-3-community/2-3-07-high-winrate-claims-unverified.md), [2-3-08](2-3-community/2-3-08-signal-account-audits.md) | [families/other.md](families/other.md) |
 
 ## 가족별 아이디어 제목
 
@@ -46,6 +47,7 @@
 - **2-1-19** nautilus_trader: Rust 네이티브 거래 엔진과 EMACross 예제 (우선순위 3, 용도: 계산·시험 도구)
 - **2-1-20** technical(freqtrade): Freqtrade 공식 보조 지표(EMA·DEMA·TEMA·Laguerre RSI) (우선순위 3, 용도: 계산 도구)
 - **2-1-21** pandas-ta-classic: pandas-ta 계승 지표 라이브러리(EMA·SMA·RSI 250+) (우선순위 3, 용도: 계산 도구)
+- **2-2-14** Elliott Wave Oscillator (EWO): SMA 5와 SMA 35의 차이 오실레이터 (우선순위 2, 용도: 모멘텀 필터 참고만)
 - **2-2-10** Strategy: HMA 50 + Supertrend Sniper (Gustav_Rex) (우선순위 2)
 - **2-2-11** Multi-Timeframe Trend Ribbon & Pullback Signals (PhenLabs): 효율비율 '횡보 잠금' (우선순위 4)
 - **2-3-01** Hedonist Reality Check: 인기 전략 30개를 Binance 퍼프 100종에서 정직하게 시험 (우선순위 5)
@@ -75,6 +77,13 @@
 ### 일목구름
 - **2-2-07** SuperIchi Strategy (kevinmck100): 일목균형표 5조건 + 눌림 후 재진입 (우선순위 2)
 - **2-3-01** Hedonist Reality Check: 인기 전략 30개를 Binance 퍼프 100종에서 정직하게 시험 (우선순위 5)
+- **2-1-20** technical(freqtrade): Freqtrade 공식 보조 지표 — `ichimoku()` 후행스팬 룩어헤드 주의 (우선순위 3, 용도: 계산 도구)
+- **2-1-21** pandas-ta-classic: pandas-ta 계승 지표 라이브러리 — `ichimoku`는 `lookahead=False` 필요 (우선순위 3, 용도: 계산 도구)
+
+### 엘리엇 파동
+- **2-1-22** ElliottWaveAnalyzer (drstevendev): 완성된 OHLC 차트의 엘리엇 모노웨이브 스캐너 (우선순위 2, 용도: 계산 도구)
+- **2-2-13** Elliott Wave [LuxAlgo]: 자동 엘리엇 5파·ABC와 피보 되돌림 (우선순위 2)
+- **2-2-14** Elliott Wave Oscillator (EWO): SMA 5와 SMA 35의 차이 오실레이터 (우선순위 2, 용도: 모멘텀 필터 참고만)
 
 ### 지지·저항 / 시장구조(유동성·BOS·FVG)
 - **2-1-01** smart-money-concepts: 스윙·유동성 풀·BOS/CHoCH 라이브러리 (우선순위 5)
@@ -89,6 +98,9 @@
 ### 거래량 / 볼륨프로파일
 - **2-2-05** Price and Volume Breakout Buy Strategy (TradeDots): 가격+거래량 동시 돌파 (우선순위 3)
 - **2-2-09** Value Area Trail (MarkitTick): 거래량 가치영역 경계를 따라가는 추적선 (우선순위 3)
+- **2-2-15** Volume Profile / Fixed Range: TradingView 내장 고정 구간 거래량 프로파일 (우선순위 3)
+- **2-1-06** ta-lib-python: TA-Lib 파이썬 래퍼 — `OBV`·`AD`·`ADOSC` 거래량 지표 (우선순위 3, 용도: 계산 도구)
+- **2-1-07** freqtrade-strategies: Freqtrade 공식 전략 모음 — 롤링 거래량 평균·volume_ratio·OBV 확인 예 (우선순위 2, 용도: 진입 신호 참고만)
 
 ### ATR / 변동성
 - **2-1-03** quant-trading(je-suis-tm): RSI 패턴·볼린저 W·파라볼릭SAR·MACD 백테스트 모음 (우선순위 2)
@@ -121,6 +133,7 @@
 - **2-1-19** nautilus_trader: Rust 네이티브 거래 엔진과 EMACross 예제 (우선순위 3, 용도: 계산·시험 도구)
 - **2-1-20** technical(freqtrade): Freqtrade 공식 보조 지표(EMA·DEMA·TEMA·Laguerre RSI) (우선순위 3, 용도: 계산 도구)
 - **2-1-21** pandas-ta-classic: pandas-ta 계승 지표 라이브러리(EMA·SMA·RSI 250+) (우선순위 3, 용도: 계산 도구)
+- **2-1-22** ElliottWaveAnalyzer (drstevendev): 완성된 OHLC 차트의 엘리엇 모노웨이브 스캐너 (우선순위 2, 용도: 계산 도구)
 - **2-3-02** r/algotrading u/goshetovan: Binance 선물 추세추종 886거래 백테스트 (우선순위 2)
 - **2-3-03** r/algotradingcrypto u/CamundaJenkins: 4h/1d 멀티 플레이북(sweep-reclaim 등) (우선순위 4)
 - **2-3-05** X @DaviddDotTech: 'Trendhoo v5' BTC 2시간봉 숏 전략 373거래 (우선순위 2)
@@ -151,3 +164,18 @@
 | 2-1-19 | RSI, 이동평균, 기타 | 스트리밍 EMA/MA/RSI, EMACross 10/20 | 계산·시험 도구 / 추세 필터 참고 |
 | 2-1-20 | RSI, 이동평균, 기타 | EMA·DEMA·TEMA·ZEMA·Laguerre RSI 등 | 계산 도구 |
 | 2-1-21 | RSI, 이동평균, 기타 | EMA·SMA·RSI 등 250+ (pandas-ta 계승) | 계산 도구 |
+
+## 용도별 분류 (엘리엇·일목·거래량 추가 항목)
+
+우리 규칙: 지지를 먼저 보고, 손절은 지지 아래 4시간 ATR 1배 이상. 보조지표는 타이브레이커나 추세 필터로만 쓰고 단독 진입 신호로 쓰지 않는다.
+
+| 번호 | 방법(가족) | 지표 | 용도 |
+|---|---|---|---|
+| 2-1-22 | 엘리엇 파동, 기타 | 모노웨이브 스캐너(skip, 1봉 우측 확인) | 계산 도구 / 필터 참고 |
+| 2-2-13 | 엘리엇 파동 | ZigZag 기반 5파·ABC (length=10 예) | 필터 참고만 (단독 사용 금지) |
+| 2-2-14 | 엘리엇 파동, 이동평균 | EWO = SMA(5)−SMA(35) | 모멘텀 필터 참고만 (단독 사용 금지) |
+| 2-2-15 | 거래량 / 볼륨프로파일 | FRVP POC·VAH·VAL | 합류 가점 참고 (전체 구간은 룩어헤드) |
+| 2-1-06 | 거래량 / 볼륨프로파일 (기존 항목 메모) | OBV·AD·ADOSC | 계산 도구 / 거래량 확인 필터 |
+| 2-1-07 | 거래량 / 볼륨프로파일 (기존 항목 메모) | 롤링 거래량 평균·volume_ratio·OBV | 진입 신호 참고만 (단독 사용 금지) |
+| 2-1-20 | 일목구름 (기존 항목 메모) | ichimoku() — 후행스팬 룩어헤드 | 계산 도구 (인과 부분만) |
+| 2-1-21 | 일목구름 (기존 항목 메모) | ichimoku(..., lookahead=False) | 계산 도구 (인과 부분만) |
