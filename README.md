@@ -1,6 +1,6 @@
 # TR (트레이딩 리서치) — 매매 전략 연구 라이브러리
 
-공개 저장소: [https://github.com/ohnoes-jj/TR](https://github.com/ohnoes-jj/TR) (구 T2-research → TL, 공개 유지). 프로그램 폴더 번호는 그대로 T/2.
+공개 저장소: [https://github.com/ohnoes-jj/TR](https://github.com/ohnoes-jj/TR) TR (트레이딩 리서치), 공개 유지. 프로그램 폴더 번호는 그대로 T/2.
 
 ## 이 폴더의 역할
 - **T/1** = 메인 알고리즘(지지 우선 4h ATR 방식, 현재 1-1). 사용자 승인 없이는 바꾸지 않음. *(아직 만들지 않음)*
