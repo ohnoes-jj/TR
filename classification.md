@@ -5,7 +5,7 @@
 | 가족 | 대표 방법(쉬운 말) | 아이디어 | 선별 파일 |
 |---|---|---|---|
 | 추세선/돌파 | 대각선 추세선·박스 돌파, 가격/거래량 돌파 | [2-2-05](2-2-tradingview/2-2-05-price-volume-breakout.md), [2-2-06](2-2-tradingview/2-2-06-trendline-breaks-multi-fib-supertrend.md) | [families/trendline.md](families/trendline.md) |
-| 피보나치 | 스윙 되돌림 구간(0.5~0.786), 확장 목표 | [2-2-03](2-2-tradingview/2-2-03-fib-pullback-reversal-zones.md), [2-2-04](2-2-tradingview/2-2-04-zigzag-pa-fib-strategy.md), [2-2-06](2-2-tradingview/2-2-06-trendline-breaks-multi-fib-supertrend.md), [2-3-01](2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md) | [families/fibonacci.md](families/fibonacci.md) |
+| 피보나치 | 스윙 되돌림 구간(0.236~0.786), 3점 확장 목표 | [2-2-03](2-2-tradingview/2-2-03-fib-pullback-reversal-zones.md), [2-2-04](2-2-tradingview/2-2-04-zigzag-pa-fib-strategy.md), [2-2-06](2-2-tradingview/2-2-06-trendline-breaks-multi-fib-supertrend.md), [2-2-16](2-2-tradingview/2-2-16-fibonacci-retracement.md), [2-2-17](2-2-tradingview/2-2-17-trend-based-fib-extension.md), [2-3-01](2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md), [2-1-20](2-1-github/2-1-20-freqtrade-technical-ema-indicators.md) | [families/fibonacci.md](families/fibonacci.md) |
 | 이동평균 | EMA/HMA 교차·리본·눌림, SMA 크로스오버 예제, EMA/SMA 계산 도구 | [2-1-03](2-1-github/2-1-03-quant-trading-indicator-suite.md), [2-1-05](2-1-github/2-1-05-vectorbt-sweep-engines.md), [2-1-06](2-1-github/2-1-06-talib-python-indicators.md), [2-1-07](2-1-github/2-1-07-freqtrade-strategies-rsi.md), [2-1-08](2-1-github/2-1-08-backtrader-sma-crossover.md), [2-1-09](2-1-github/2-1-09-backtesting-py-smacross.md), [2-1-10](2-1-github/2-1-10-bukosabino-ta-indicators.md), [2-1-11](2-1-github/2-1-11-ta4j-java-indicators.md), [2-1-12](2-1-github/2-1-12-technicalindicators-js.md), [2-1-13](2-1-github/2-1-13-freqtrade-core-sample-rsi.md), [2-1-14](2-1-github/2-1-14-cinar-indicator-rsi.md), [2-1-15](2-1-github/2-1-15-stock-indicators-dotnet.md), [2-1-16](2-1-github/2-1-16-quantconnect-lean.md), [2-1-17](2-1-github/2-1-17-financetoolkit.md), [2-1-18](2-1-github/2-1-18-vemuri-finance-ma-rsi.md), [2-1-19](2-1-github/2-1-19-nautilus-trader-ema-indicators.md), [2-1-20](2-1-github/2-1-20-freqtrade-technical-ema-indicators.md), [2-1-21](2-1-github/2-1-21-pandas-ta-classic-ema-ma-rsi.md), [2-2-14](2-2-tradingview/2-2-14-elliott-wave-oscillator-ewo.md), [2-2-10](2-2-tradingview/2-2-10-hma50-supertrend-sniper.md), [2-2-11](2-2-tradingview/2-2-11-mtf-trend-ribbon-pullback.md), [2-3-01](2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md) | [families/moving-average.md](families/moving-average.md) |
 | RSI | 과매도 반등, 다이버전스, RSI 패턴, RSI 계산 도구 | [2-1-03](2-1-github/2-1-03-quant-trading-indicator-suite.md), [2-1-06](2-1-github/2-1-06-talib-python-indicators.md), [2-1-07](2-1-github/2-1-07-freqtrade-strategies-rsi.md), [2-1-10](2-1-github/2-1-10-bukosabino-ta-indicators.md), [2-1-11](2-1-github/2-1-11-ta4j-java-indicators.md), [2-1-12](2-1-github/2-1-12-technicalindicators-js.md), [2-1-13](2-1-github/2-1-13-freqtrade-core-sample-rsi.md), [2-1-14](2-1-github/2-1-14-cinar-indicator-rsi.md), [2-1-15](2-1-github/2-1-15-stock-indicators-dotnet.md), [2-1-16](2-1-github/2-1-16-quantconnect-lean.md), [2-1-17](2-1-github/2-1-17-financetoolkit.md), [2-1-18](2-1-github/2-1-18-vemuri-finance-ma-rsi.md), [2-1-19](2-1-github/2-1-19-nautilus-trader-ema-indicators.md), [2-1-20](2-1-github/2-1-20-freqtrade-technical-ema-indicators.md), [2-1-21](2-1-github/2-1-21-pandas-ta-classic-ema-ma-rsi.md), [2-3-01](2-3-community/2-3-01-hedonist-hall-of-shame-baselines.md), [2-3-04](2-3-community/2-3-04-s1rozha-rsi-btc-daily.md) | [families/rsi.md](families/rsi.md) |
 | 스토캐스틱 | 과매도/과매수 교차, Z-score 결합 | [2-2-12](2-2-tradingview/2-2-12-stochastic-zscore.md) | [families/stochastic.md](families/stochastic.md) |
@@ -27,6 +27,9 @@
 - **2-2-04** [STRATEGY][RS] ZigZag PA Strategy V4.1 (RicardoSantos): 지그재그 + 피보 범위 전략 (우선순위 1)
 - **2-2-06** Trendline Breaks with Multi Fibonacci Supertrend (FibonacciFlux) (우선순위 1)
 - **2-3-01** Hedonist Reality Check: 인기 전략 30개를 Binance 퍼프 100종에서 정직하게 시험 (우선순위 5)
+- **2-2-16** Fibonacci Retracement: TradingView 내장 피보나치 되돌림 도구 (우선순위 3)
+- **2-2-17** Trend-Based Fib Extension: TradingView 내장 3점 피보 확장 도구 (우선순위 3)
+- **2-1-20** technical(freqtrade): Freqtrade 공식 보조 지표(EMA·DEMA·TEMA·Laguerre RSI) (우선순위 3, 용도: 계산 도구, `fibonacci_retracements` · window=0 룩어헤드)
 
 ### 이동평균
 - **2-1-03** quant-trading(je-suis-tm): RSI 패턴·볼린저 W·파라볼릭SAR·MACD 백테스트 모음 (우선순위 2)
@@ -162,7 +165,7 @@
 | 2-1-17 | RSI, 이동평균, 기타 | technicals RSI(14) 등 150+ | 계산 도구 |
 | 2-1-18 | 이동평균, RSI, 기타 | SMA(20)/SMA(50) 교차, RSI 회귀 30/50/70 | 계산·시험 도구 / 진입 신호 참고만 (단독 사용 금지) |
 | 2-1-19 | RSI, 이동평균, 기타 | 스트리밍 EMA/MA/RSI, EMACross 10/20 | 계산·시험 도구 / 추세 필터 참고 |
-| 2-1-20 | RSI, 이동평균, 기타 | EMA·DEMA·TEMA·ZEMA·Laguerre RSI 등 | 계산 도구 |
+| 2-1-20 | RSI, 이동평균, 피보나치, 기타 | EMA·DEMA·TEMA·ZEMA·Laguerre RSI, fibonacci_retracements | 계산 도구 |
 | 2-1-21 | RSI, 이동평균, 기타 | EMA·SMA·RSI 등 250+ (pandas-ta 계승) | 계산 도구 |
 
 ## 용도별 분류 (엘리엇·일목·거래량 추가 항목)
@@ -179,3 +182,13 @@
 | 2-1-07 | 거래량 / 볼륨프로파일 (기존 항목 메모) | 롤링 거래량 평균·volume_ratio·OBV | 진입 신호 참고만 (단독 사용 금지) |
 | 2-1-20 | 일목구름 (기존 항목 메모) | ichimoku() — 후행스팬 룩어헤드 | 계산 도구 (인과 부분만) |
 | 2-1-21 | 일목구름 (기존 항목 메모) | ichimoku(..., lookahead=False) | 계산 도구 (인과 부분만) |
+
+## 용도별 분류 (피보나치 되돌림·확장 추가 항목)
+
+우리 규칙: 지지를 먼저 보고, 손절은 지지 아래 4시간 ATR 1배 이상. 피보 되돌림은 합류 가점, 확장은 목표 후보로만 쓰고 단독 진입 신호로 쓰지 않는다.
+
+| 번호 | 방법(가족) | 지표 | 용도 |
+|---|---|---|---|
+| 2-2-16 | 피보나치 | 내장 되돌림 도구·Auto Fib (확정 스윙만) | 합류 가점 참고 (미확정 피벗은 룩어헤드) |
+| 2-2-17 | 피보나치 | 내장 3점 확장·Auto Fib Extension | 목표 후보 참고 (진행 중 3점은 룩어헤드) |
+| 2-1-20 | 피보나치 (기존 항목 메모) | fibonacci_retracements(window=120) | 계산 도구 (window=0 금지, 3점 확장 없음) |
